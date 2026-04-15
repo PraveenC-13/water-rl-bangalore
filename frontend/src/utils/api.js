@@ -3,7 +3,7 @@
  * Falls back gracefully if backend is not available.
  */
 
-const BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:8000';
+const API_BASE = "https://water-rl-bangalore.onrender.com";
 
 async function apiCall(endpoint, options = {}) {
   const response = await fetch(`${BASE_URL}${endpoint}`, {
