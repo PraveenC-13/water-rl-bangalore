@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Whitefield",
+    "lat": 12.9698,
+    "lng": 77.7499,
+    "demand": 5200,
+    "water": 2800,
+    "population": 420000,
+    "area_type": "IT Hub",
+    "priority": "high",
+    "tankers_available": 3
+  },
+  {
+    "id": 2,
+    "name": "Yelahanka",
+    "lat": 13.1007,
+    "lng": 77.5963,
+    "demand": 3100,
+    "water": 2500,
+    "population": 280000,
+    "area_type": "Residential",
+    "priority": "medium",
+    "tankers_available": 2
+  },
+  {
+    "id": 3,
+    "name": "Hebbal",
+    "lat": 13.0353,
+    "lng": 77.5969,
+    "demand": 2800,
+    "water": 1800,
+    "population": 210000,
+    "area_type": "Mixed",
+    "priority": "medium",
+    "tankers_available": 2
+  },
+  {
+    "id": 4,
+    "name": "Indiranagar",
+    "lat": 12.9784,
+    "lng": 77.6408,
+    "demand": 4500,
+    "water": 3200,
+    "population": 380000,
+    "area_type": "Commercial",
+    "priority": "high",
+    "tankers_available": 4
+  },
+  {
+    "id": 5,
+    "name": "Electronic City",
+    "lat": 12.8399,
+    "lng": 77.6770,
+    "demand": 6000,
+    "water": 2200,
+    "population": 510000,
+    "area_type": "IT Hub",
+    "priority": "high",
+    "tankers_available": 3
+  },
+  {
+    "id": 6,
+    "name": "Kengeri",
+    "lat": 12.9063,
+    "lng": 77.4824,
+    "demand": 2400,
+    "water": 1900,
+    "population": 195000,
+    "area_type": "Residential",
+    "priority": "low",
+    "tankers_available": 1
+  },
+  {
+    "id": 7,
+    "name": "BTM Layout",
+    "lat": 12.9165,
+    "lng": 77.6101,
+    "demand": 3800,
+    "water": 2600,
+    "population": 320000,
+    "area_type": "Mixed",
+    "priority": "medium",
+    "tankers_available": 2
+  },
+  {
+    "id": 8,
+    "name": "KR Puram",
+    "lat": 13.0089,
+    "lng": 77.6977,
+    "demand": 3500,
+    "water": 2100,
+    "population": 290000,
+    "area_type": "Residential",
+    "priority": "medium",
+    "tankers_available": 2
+  }
+]
